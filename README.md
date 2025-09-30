@@ -14,19 +14,23 @@ npm init -y
 - Dentro do package.json
 
 Adicione:
+
   "type": "module",(em baixo da main)
   "dev": "node server.js"(em "scripts" em baixo do test)
 
 # Instalação de bibliotecas
 
 - Express:
+  
     npm i express
+  
 ##
 
 - Token:
+  
     npm i jsonwebtoken
 
-# Criando um arquivo "server.js" dentro da pasta "src" PS: NÃO TENHO POIS É ALGO RAPIDO PARA SE FAZER
+# Criando um arquivo "server.js" dentro da pasta "src" 
 
 - Dentro do arquivo server.js
 - Importe as bibliotecas
@@ -40,7 +44,10 @@ Adicione:
     const PORT = 3000;
 - Já colocando a chave secreta 
     const SECRET_KEY = 'cf64cae1888107c6ededc53b6cab6e08e6cae78c'
-- PS: O QUE TA DENTRO DA ASPAS SIMPLES É UM NOME "meusegredo" QUE FOI MANDADO PARA UM SITE: https://www.md5hashgenerator.com/ DEIXANDO MAIS SEGURO
+- PS: SITE PARA DEIXAR A SENHA MAIS SEGURA:
+
+  https://www.md5hashgenerator.com/
+  
 ##
 
 - Passando para o sistema que vamos trabalhar com dados via json
